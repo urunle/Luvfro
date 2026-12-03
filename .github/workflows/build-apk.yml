@@ -26,11 +26,10 @@ jobs:
           cache: gradle
 
       - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4
 
       - name: Install Android 37 SDK packages
-        run: sdkmanager "platforms;android-37" "build-tools;37.0.0" "platform-tools"
-
+        run: sdkmanager --install "platforms;android-37.0" "build-tools;37.0.0"
       - name: Build APK
         run: ./gradlew --no-daemon clean assembleDebug
 
