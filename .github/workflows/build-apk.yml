@@ -33,8 +33,7 @@ jobs:
 
       - name: Install Android SDK packages
         run: |
-          sdkmanager --install "platforms;android-37.0" "build-tools;37.0.0"
-
+          sdkmanager --install "platforms;android-37.0" "build-tools;36.0.0"
       - name: Grant permission to Gradle
         run: chmod +x gradlew
 
